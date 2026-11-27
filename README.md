@@ -9,13 +9,13 @@
 <a href="https://github.com/mdinehin/laravel-event-management-api/actions/workflows/tests.yml"><img src="https://github.com/mdinehin/laravel-event-management-api/workflows/Tests/badge.svg" alt="Tests"></a>
 <a href="https://github.com/mdinehin/laravel-event-management-api/actions/workflows/coding-standards.yml"><img src="https://github.com/mdinehin/laravel-event-management-api/actions/workflows/coding-standards.yml/badge.svg" alt="Coding Standards"></a>
 
-A robust RESTful API built with Laravel 13 designed for seamless event organization and participant tracking.
+A robust RESTful API designed for seamless event organization and participant tracking.
 
 Emphasizing strict type safety, comprehensive static analysis, and secure architectural patterns, this API provides a scalable foundation for modern event-driven applications.
 
 ## Features
 
-- Event & Attendee Management: Full CRUD operations for organizing events, updating schedules, and managing participant registrations.
+- Event and Attendee Management: Full CRUD operations for organizing events, updating schedules, and managing participant registrations.
 - Secure API Authentication: Protected endpoints secured via robust Bearer token authentication.
 - Granular Authorization: Fine-grained access control enforced using Laravel Gates and Policies to secure resource ownership and actions.
 - Automated Reminders: Background queue processing and scheduled commands (`events:send-reminders`) to deliver timely email notifications to attendees.
